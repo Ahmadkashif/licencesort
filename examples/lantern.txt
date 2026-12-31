@@ -1,0 +1,7 @@
+Lantern Research Licence
+
+The model and its code are made available for research and teaching at universities and other non-profit organisations.
+
+You may copy and modify the code for non-commercial purposes only. Any commercial use, including use inside a product or a paid service, needs a separate written agreement with the authors.
+
+Please cite our paper in any publication that uses the code.
