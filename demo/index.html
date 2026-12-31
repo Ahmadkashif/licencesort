@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>licencesort: what kind of licence is this?</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e9e4da;color:#26221c;font:17px/1.6 'Gill Sans','Gill Sans Nova',Lato,'Trebuchet MS',sans-serif}
+main{max-width:1040px;margin:auto;padding:48px 22px 72px}h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:0 0 16px;font-weight:700}h2{font-size:27px;margin:60px 0 10px}p{max-width:68ch;margin:0 0 16px}
+.lic{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;margin:28px 0 40px;align-items:start}
+pre{margin:0;background:#fffdf8;border:1px solid #cfc6b4;padding:22px 24px;font:14.5px/1.65 'Courier Prime','Courier New',Courier,monospace;white-space:pre-wrap;overflow-wrap:anywhere}mark{color:inherit;padding:1px 0}
+.open mark{background:#bfe8b8}.share mark{background:#ffe27a}.limits mark{background:#ffc2b0}
+.tag{background:#fff;border-radius:26px 26px 6px 6px;padding:42px 22px 18px;position:relative;border-top:10px solid}.tag:before{content:"";position:absolute;top:10px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:#e9e4da;border:2px solid #b3a88f}
+.open .tag{border-color:#3d8b37}.share .tag{border-color:#c79a00}.limits .tag{border-color:#c8492b}.tag b{display:block;font-size:22px;line-height:1.2;margin-bottom:6px}.tag p{font-size:15.5px;line-height:1.45;margin:0 0 10px}.tag ul{margin:0 0 10px;padding-left:18px;font-size:15px;line-height:1.45}
+.bar{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;margin:7px 0;max-width:640px}.bar i{height:20px;background:#a59a83;display:block}.bar.us i{background:#2f5d8a}.bar.us{font-weight:700}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}h3{margin:26px 0 8px;font-size:18px}
+.small{font-size:15px;color:#554d40}@media(max-width:760px){.lic{grid-template-columns:minmax(0,1fr)}.tag{order:-1}pre{padding:16px}.bar{grid-template-columns:118px 1fr 52px}}
+</style><main>
+<h1>What kind of licence is this?</h1>
+<p>Software comes with legal small print. Well-known licences are easy to look up. licencesort reads the unusual ones, says what kind each seems to be, and marks the lines that show it.</p>
+<h2>Four made-up licences, sorted</h2><section class="lic open"><pre>Pebble Tools Licence, version 1
+
+<mark>Anyone may use, copy, change and pass on this software, for any purpose and without paying a fee.</mark>
+
+1. Keep this notice and the names of the authors in every copy.
+2. <mark>If you changed the software, say so clearly in the copy you pass on.</mark>
+
+The software is provided as is, without warranty of any kind. <mark>The authors are not liable for any damages that come from using it.</mark></pre><div class="tag"><b>Open use</b><p>You may use, change and pass it on, with few duties.</p><p>Most likely kind: <strong>permissive</strong>.</p><ul><li>free of charge or for any purpose</li><li>changes must be marked</li></ul></div></section><section class="lic share"><pre>Commons Workshop Licence
+
+<mark>You may run, copy and modify this program.</mark> <mark>If you distribute the program, or any work based on it, you must license the whole work under the terms of this licence.</mark>
+
+<mark>You must provide the complete source code for every version you distribute, at no extra charge.</mark> You may not add further restrictions on the rights granted here.
+
+This program comes with no warranty.</pre><div class="tag"><b>Share back</b><p>You may use and change it, but if you pass it on you must share source or keep the same licence.</p><p>Most likely kind: <strong>copyleft</strong>. <strong>Not sure:</strong> read it yourself.</p><ul><li>changed versions must carry the same licence</li><li>source code must be given</li></ul></div></section><section class="lic limits"><pre>Marsh Data Viewer, terms of use
+
+By installing or using the software you agree to these terms. <mark>The software is licensed, not sold.</mark>
+
+<mark>We grant you a limited, non-exclusive, non-transferable licence to use the software for your own internal purposes.</mark> <mark>You may not modify, reverse engineer, decompile, rent or redistribute the software.</mark>
+
+All title and ownership rights remain with Marsh. This licence terminates at once if you break any of these terms.</pre><div class="tag"><b>Limits on use</b><p>What you may do is limited, for example no business use, no changes, no passing on, or a payment.</p><p>Most likely kind: <strong>proprietary free</strong>.</p><ul><li>it is licensed, not sold</li><li>inside your company only</li><li>no taking apart</li><li>you may not change it</li><li>you may not pass it on</li></ul></div></section><section class="lic limits"><pre>Lantern Research Licence
+
+<mark>The model and its code are made available for research and teaching at universities and other non-profit organisations.</mark>
+
+<mark>You may copy and modify the code for non-commercial purposes only.</mark> <mark>Any commercial use, including use inside a product or a paid service, needs a separate written agreement with the authors.</mark>
+
+Please cite our paper in any publication that uses the code.</pre><div class="tag"><b>Limits on use</b><p>What you may do is limited, for example no business use, no changes, no passing on, or a payment.</p><p>Most likely kind: <strong>non-commercial</strong>.</p><ul><li>no commercial use</li></ul></div></section>
+<h2>How often is it right?</h2>
+<p>Tested on 620 real licences from 313 families it had never seen. A family is every licence from one owner, plus near copies.</p>
+<h3>Open use, share back, limits or other</h3><div class="bar "><span>Closest known</span><i style="width:73.9%"></i><span>74%</span></div><div class="bar us"><span>licencesort</span><i style="width:81.1%"></i><span>81%</span></div><div class="bar us"><span>When it is sure</span><i style="width:94.8%"></i><span>95%</span></div>
+<h3>The exact kind, out of ten</h3><div class="bar "><span>Closest known</span><i style="width:46.0%"></i><span>46%</span></div><div class="bar us"><span>licencesort</span><i style="width:62.7%"></i><span>63%</span></div><div class="bar us"><span>In its top two</span><i style="width:79.0%"></i><span>79%</span></div>
+<p style="margin-top:22px">“Closest known” copies the kind of the most similar licence. licencesort is sure about 56% of the texts, and says “not sure” on the rest.</p>
+<p><strong>The mistake to watch for:</strong> it called 224 licences open, and 42 of them really had limits on use. Among the 61 it was sure about, that happened 6 times.</p>
+<p class="small">This is a first sorting, not legal advice. No language model runs here: it is a small set of word weights in plain Python. The right answers are the categories given by the maintainers of ScanCode LicenseDB. Data: ScanCode LicenseDB, copyright nexB Inc. and others, CC BY 4.0.</p>
+</main></html>

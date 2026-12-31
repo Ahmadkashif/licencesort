@@ -1,0 +1,161 @@
+{
+ "licences": 620,
+ "families": 313,
+ "largest_family": 174,
+ "score": {
+  "kind": 0.6274193548387097,
+  "top_two": 0.7903225806451613,
+  "kind_nearest": 0.4596774193548387,
+  "kind_common": 0.29838709677419356,
+  "broad": 0.8112903225806452,
+  "broad_nearest": 0.7387096774193549,
+  "broad_common": 0.5532258064516129,
+  "sure": 0.5596774193548387,
+  "broad_sure": 0.9481268011527377
+ },
+ "ranges": {
+  "kind": [
+   0.5538,
+   0.6763
+  ],
+  "top_two": [
+   0.75,
+   0.8249
+  ],
+  "kind_nearest": [
+   0.4143,
+   0.5368
+  ],
+  "kind_common": [
+   0.2099,
+   0.4315
+  ],
+  "broad": [
+   0.7528,
+   0.8482
+  ],
+  "broad_nearest": [
+   0.6586,
+   0.787
+  ],
+  "broad_common": [
+   0.3944,
+   0.6643
+  ],
+  "sure": [
+   0.4699,
+   0.6143
+  ],
+  "broad_sure": [
+   0.898,
+   0.9735
+  ]
+ },
+ "lead": {
+  "kind": [
+   0.0684,
+   0.2369
+  ],
+  "broad": [
+   0.0349,
+   0.1319
+  ]
+ },
+ "without_add_ons": {
+  "kind": 0.6321243523316062,
+  "top_two": 0.7858376511226253,
+  "kind_nearest": 0.4525043177892919,
+  "kind_common": 0.30915371329879104,
+  "broad": 0.8134715025906736,
+  "broad_nearest": 0.7392055267702936,
+  "broad_common": 0.5872193436960277,
+  "sure": 0.5578583765112263,
+  "broad_sure": 0.9473684210526315
+ },
+ "by_kind": {
+  "commercial": {
+   "licences": 50,
+   "found": 19,
+   "called": 26
+  },
+  "copyleft": {
+   "licences": 26,
+   "found": 9,
+   "called": 24
+  },
+  "free with limits on use": {
+   "licences": 19,
+   "found": 1,
+   "called": 13
+  },
+  "limited copyleft": {
+   "licences": 51,
+   "found": 27,
+   "called": 45
+  },
+  "non-commercial": {
+   "licences": 76,
+   "found": 57,
+   "called": 84
+  },
+  "other agreement": {
+   "licences": 6,
+   "found": 4,
+   "called": 8
+  },
+  "permissive": {
+   "licences": 185,
+   "found": 150,
+   "called": 216
+  },
+  "proprietary free": {
+   "licences": 170,
+   "found": 116,
+   "called": 180
+  },
+  "public domain": {
+   "licences": 9,
+   "found": 5,
+   "called": 8
+  },
+  "source-available": {
+   "licences": 28,
+   "found": 1,
+   "called": 16
+  }
+ },
+ "called_open": {
+  "all": [
+   224,
+   42
+  ],
+  "sure": [
+   61,
+   6
+  ]
+ },
+ "broad_table": {
+  "open": {
+   "open": 162,
+   "limits": 22,
+   "share back": 9,
+   "other": 1
+  },
+  "share back": {
+   "share back": 48,
+   "limits": 8,
+   "open": 20,
+   "other": 1
+  },
+  "limits": {
+   "limits": 289,
+   "share back": 10,
+   "open": 42,
+   "other": 2
+  },
+  "other": {
+   "share back": 2,
+   "other": 4
+  }
+ }
+}
